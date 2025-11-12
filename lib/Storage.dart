@@ -28,7 +28,7 @@ Future<void> checkReminders(List<Task> tasks, bool running) async {
           !task.iscompleted &&
           task.duetime!.difference(now).inSeconds <= 60 &&
           task.duetime!.difference(now).inSeconds > 0) {
-        print("🔔 Reminder: '${task.title}' is due at ${task.duetime}");
+        print("Reminder: '${task.title}' is due at ${task.duetime}");
       }
     }
     await Future.delayed(Duration(seconds: 30));
